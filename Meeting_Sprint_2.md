@@ -1,0 +1,1 @@
+- 2/13/24: Split up tasks on what diagrams to complete. Created a Trello dashboard for the group
