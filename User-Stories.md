@@ -9,3 +9,9 @@ User ID: 2
 Title: Rick Riordan New Series
 
 Details: Rick Riordan is interested in putting the first book of his new series on Books-R-Us. He already has a pre-existing account, so he logs in using his username and password. He navigates to add new listing and enters in the name of his book "Percy Jackson 2: Electric Boogaloo", the price, and quantity to be listed. The system processes the request and adds the listing to the website for other users to search for and to the database for storage.
+
+User ID: 3
+
+Title: Jim Beam Removing a Scammer
+
+Details: Jim Beam is an admin and is going over emails received from multiple users about a seller falsifying their stock leading to unreceived shipments and complaints about the user. He logs into his admin account and navigates to the database to deal with the scammer's account. He locates the User ID of the scammer linked to the email, username, and password of the user. Jim alters both the username and password of the scammer, effectively blacklisting the email from the website. He then removes the scammer's listed books from the website.
