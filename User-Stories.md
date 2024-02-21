@@ -15,3 +15,15 @@ User ID: 3
 Title: Jim Beam Removing a Scammer
 
 Details: Jim Beam is an admin and is going over emails received from multiple users about a seller falsifying their stock leading to unreceived shipments and complaints about the user. He logs into his admin account and navigates to the database to deal with the scammer's account. He locates the User ID of the scammer linked to the email, username, and password of the user. Jim alters both the username and password of the scammer, effectively blacklisting the email from the website. He then removes the scammer's listed books from the website.
+
+User ID: 4
+
+Title: Devin Neal Creates an Account
+
+Details: Devin Neal attempts to create an account; however, he enters invalid info to which the system responds with "Please Enter Valid Credentials". He enters in valid credentials after his second attempt and his account along with a User ID associated with his account is created.
+
+User ID: 5
+
+Title: Ted Buys a Cooking Book for His Friend
+
+Details: Ted wants to buy a cooking book for his friend Dahmer. He logs in and searches for the desired cooking book, adding one to cart. He decides to add another for himself and increases the quantity in his cart.
