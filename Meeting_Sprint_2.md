@@ -1,1 +1,3 @@
 - 2/13/24: Split up tasks on what diagrams to complete. Created a Trello dashboard for the group
+- 2/16/24:  
+- 2/20/24: Finished up modeling diagrams for Use-case and UML. 
