@@ -1,3 +1,4 @@
 - 2/13/24: Split up tasks on what diagrams to complete. Created a Trello dashboard for the group
-- 2/16/24:  
+- 2/16/24: Looked over diagrams of each person to make sure everything was correct and consistent throughout.
 - 2/20/24: Finished up modeling diagrams for Use-case and UML. 
+- 2/21/24: Finalized Sprint 2 and submitted all documents.
