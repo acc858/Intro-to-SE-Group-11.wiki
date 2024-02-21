@@ -1,1 +1,1 @@
-![](https://app.creately.com/d/emaS2zk0r3O/edit)[Architecture Diagram](https://app.creately.com/d/emaS2zk0r3O/view)
+![](https://app.creately.com/d/emaS2zk0r3O/edit)
