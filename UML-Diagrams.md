@@ -1,0 +1,1 @@
+All UML Diagrams are included in this wiki. 
