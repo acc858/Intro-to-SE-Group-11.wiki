@@ -1,4 +1,4 @@
-- 2/13/24: Split up tasks on what diagrams to complete. Created a Trello dashboard for the group
-- 2/16/24: Looked over diagrams of each person to make sure everything was correct and consistent throughout.
-- 2/20/24: Finished up modeling diagrams for Use-case and UML. 
-- 2/21/24: Finalized Sprint 2 and submitted all documents.
+- 2/13/24: Split up tasks on what diagrams to complete. Created a Trello dashboard for the group. 1 Hour & 30 Minutes Meeting.
+- 2/16/24: Looked over diagrams of each person to make sure everything was correct and consistent throughout. 45 Minute Meeting.
+- 2/20/24: Finished up modeling diagrams for Use-case and UML. 1 Hour Meeting
+- 2/21/24: Finalized Sprint 2 and submitted all documents. 3 and a half hour meeting.
