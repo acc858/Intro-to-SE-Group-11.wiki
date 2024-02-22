@@ -3,3 +3,4 @@
 ![Log INto](https://github.com/acc858/Intro-to-SE-Group-11/assets/131470973/0cfa52fe-52ba-447c-bc01-89da22391b8c)
 ![Purchase](https://github.com/acc858/Intro-to-SE-Group-11/assets/131470973/94ca34cc-94e7-4bc7-ab0a-25029955f9e5)
 ![Update](https://github.com/acc858/Intro-to-SE-Group-11/assets/131470973/9330e57f-f437-42d8-a964-59feed6db0e9)
+![AddRemove](https://github.com/acc858/Intro-to-SE-Group-11/assets/131470973/b4a1dad5-18be-4a83-b205-19def2579b90)
